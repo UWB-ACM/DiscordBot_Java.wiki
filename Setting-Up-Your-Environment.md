@@ -1,5 +1,7 @@
 # Setting Up Your Environment
 
+**NOTE** This page assumes you have already read the [Prerequisites](https://github.com/UWB-ACM/DiscordBot_Java#prerequisites) section.
+
 ## Setting up Gradle
 
 Gradle is a quite simple tool to use, after it is set up properly. In order to check to see if it is properly set up, type into the command line:
@@ -47,4 +49,3 @@ Type in the following command:
     gradle idea
 
 **Note** You might need to import the project as a Gradle project when you open IntelliJ.
-
